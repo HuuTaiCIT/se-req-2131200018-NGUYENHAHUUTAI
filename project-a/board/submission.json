@@ -1,5 +1,5 @@
 {
-    "savedAt":  "2026-11-28T08:12:05.310Z",
+    "savedAt":  "2026-11-28T08:12:05.426Z",
     "groups":  [
                    {
                        "id":  "eb4f47da-b7b8-4c26-b405-cfe34cf15583",
@@ -65,6 +65,36 @@
                         "groupId":  "d4658feb-696c-4077-87d2-c5f2aaa36c44",
                         "status":  "todo",
                         "type":  "User Story",
+                        "priority":  "Medium",
+                        "owner":  ""
+                    },
+                    {
+                        "id":  "ff366715-5fa6-4947-ab27-db8f9ee604ef",
+                        "title":  "NFR Epic 1: Security and privacy: Students can view only their own schedules and r",
+                        "description":  "Security and privacy: Students can view only their own schedules and roadmaps. They must not be able to access another studentâ€™s schedule.",
+                        "groupId":  "d4658feb-696c-4077-87d2-c5f2aaa36c44",
+                        "status":  "todo",
+                        "type":  "Epic",
+                        "priority":  "Medium",
+                        "owner":  ""
+                    },
+                    {
+                        "id":  "644a9bac-be7c-48e9-aca1-d381dc4ac4a4",
+                        "title":  "NFR Epic 2: Auditability: The system must record every advisor override of a prere",
+                        "description":  "Auditability: The system must record every advisor override of a prerequisite for auditing.",
+                        "groupId":  "d4658feb-696c-4077-87d2-c5f2aaa36c44",
+                        "status":  "todo",
+                        "type":  "Epic",
+                        "priority":  "Medium",
+                        "owner":  ""
+                    },
+                    {
+                        "id":  "259075f9-aad1-4318-9f47-45c6f34b60b5",
+                        "title":  "NFR Epic 3: Data freshness and reliability: Course availability must be checked ag",
+                        "description":  "Data freshness and reliability: Course availability must be checked against current registration data. If availability cannot be verified, the system must clearly indicate that it is unconfirmed.",
+                        "groupId":  "d4658feb-696c-4077-87d2-c5f2aaa36c44",
+                        "status":  "todo",
+                        "type":  "Epic",
                         "priority":  "Medium",
                         "owner":  ""
                     }
