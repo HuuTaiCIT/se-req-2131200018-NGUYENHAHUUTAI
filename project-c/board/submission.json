@@ -1,5 +1,5 @@
 {
-    "savedAt":  "2026-11-28T09:05:18.090Z",
+    "savedAt":  "2026-11-28T09:05:53.178Z",
     "groups":  [
                    {
                        "id":  "5df336ab-7f6a-4beb-a561-9a7590e5e037",
@@ -22,6 +22,16 @@
                         "id":  "7697cac8-be7a-41a4-9db4-bb89b5b1249f",
                         "title":  "US001 - Filter menu items by peanuts",
                         "description":  "As a Student with a peanut allergy, I want to filter out items containing or possibly containing peanuts, so that I can avoid seeing unsafe food choices.\n\nAcceptance Criteria:\n- Given I enable No Peanuts, when the menu loads, then items marked as containing peanuts are hidden.\n- Given an item\u0027s peanut-allergen information is unknown, when the filter is on, then that item is hidden.\n- Given no safe items match, then the app displays a clear no-results message.",
+                        "groupId":  "1051d481-c4cb-47fa-a981-19a4f925aa95",
+                        "status":  "todo",
+                        "type":  "User Story",
+                        "priority":  "Medium",
+                        "owner":  ""
+                    },
+                    {
+                        "id":  "13862fa7-1f55-428c-a44a-87c8e72d01c4",
+                        "title":  "US002 - Place a mobile food order",
+                        "description":  "As a Student, I want to order available menu items on my phone, so that I can spend less time in the cafeteria line.\n\nAcceptance Criteria:\n- Given an item is available, when I add it, then it appears in my order summary with its quantity.\n- Given an item is unavailable, when I submit an order containing it, then submission is blocked and the item is identified.\n- Given all items are available, when I submit, then the system confirms the order and shows its number.",
                         "groupId":  "1051d481-c4cb-47fa-a981-19a4f925aa95",
                         "status":  "todo",
                         "type":  "User Story",
