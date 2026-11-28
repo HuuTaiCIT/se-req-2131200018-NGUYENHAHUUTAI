@@ -1,5 +1,5 @@
 {
-    "savedAt":  "2026-11-28T09:04:24.948Z",
+    "savedAt":  "2026-11-28T09:05:17.770Z",
     "groups":  [
                    {
                        "id":  "5df336ab-7f6a-4beb-a561-9a7590e5e037",
@@ -22,7 +22,7 @@
                 ],
     "analysis":  {
                      "ambiguity1":  "The student wants a No Peanuts filter to hide peanut-containing dishes, but the notes do not define whether this includes cross-contamination or precautionary may-contain labels. They also do not say how the filter treats dishes with missing or unknown allergen data. These rules affect which foods appear to an allergic student.",
-                     "ambiguity2":  "",
+                     "ambiguity2":  "The IT team says the kitchen display system must work offline for at least 10 minutes and sync when the internet returns, but the notes do not define which functions remain available, whether new orders can reach the kitchen during an outage, how offline status changes are stored, or how conflicting updates are reconciled after reconnection.",
                      "conflictSolution":  "",
                      "nfr1":  "",
                      "nfr2":  "",
