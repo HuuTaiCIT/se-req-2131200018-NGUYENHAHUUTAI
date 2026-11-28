@@ -1,5 +1,5 @@
 {
-    "savedAt":  "2026-11-28T08:59:00.505Z",
+    "savedAt":  "2026-11-28T08:59:00.588Z",
     "groups":  [
                    {
                        "id":  "c88f2d9c-8943-4a1b-af90-6a0e82e48bf8",
@@ -52,6 +52,16 @@
                         "id":  "9e21d14d-f344-4d97-b135-b9fa569130f6",
                         "title":  "US004 - Choose a safe exchange zone before chat",
                         "description":  "As a Student, I want to choose a Safe Exchange Zone before chatting about a physical meetup, so that I can arrange an exchange in an approved public place.\n\nAcceptance Criteria:\n- Given I start a chat for a physical item, when no zone is selected, then the app requires a zone before enabling chat.\n- Given I choose a zone, then the app offers only active, university-approved zones.\n- Given a zone is selected, then both participants can view the selected meetup location.",
+                        "groupId":  "ff8c8148-83ed-4e0a-99ac-ddcddcaf4009",
+                        "status":  "todo",
+                        "type":  "User Story",
+                        "priority":  "Medium",
+                        "owner":  ""
+                    },
+                    {
+                        "id":  "092ed63b-f63c-4f53-8735-b21e29f54e5e",
+                        "title":  "US005 - Maintain approved exchange zones",
+                        "description":  "As Campus Staff, I want to maintain the list of approved Safe Exchange Zones, so that students can choose current designated meetup locations.\n\nAcceptance Criteria:\n- Given I am authorized staff, when I add a zone with its name and location, then it appears in the approved list.\n- Given a zone is active, then students can select it before starting a physical-meetup chat.\n- Given I deactivate a zone, then it is no longer offered for new meetup selections.",
                         "groupId":  "ff8c8148-83ed-4e0a-99ac-ddcddcaf4009",
                         "status":  "todo",
                         "type":  "User Story",
