@@ -1,5 +1,5 @@
 {
-    "savedAt":  "2026-11-28T08:20:59.929Z",
+    "savedAt":  "2026-11-28T08:32:52.795Z",
     "groups":  [
                    {
                        "id":  "c88f2d9c-8943-4a1b-af90-6a0e82e48bf8",
@@ -22,7 +22,7 @@
                 ],
     "analysis":  {
                      "ambiguity1":  "The Student Union President requires a valid .edu email, but \"valid\" is not defined. The notes do not say whether any .edu address is accepted or only university-issued addresses, or whether users must verify ownership before creating or using an account.",
-                     "ambiguity2":  "",
+                     "ambiguity2":  "The student asks to scan a textbook barcode instead of typing its ISBN and title, but the notes do not specify which barcode formats or device cameras must be supported, where the app obtains matching book details, or what happens when a scan is unreadable or has no match. Without these rules, the scan and fallback behavior cannot be implemented consistently.",
                      "conflictSolution":  "",
                      "nfr1":  "",
                      "nfr2":  "",
