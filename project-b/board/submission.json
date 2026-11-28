@@ -1,5 +1,5 @@
 {
-    "savedAt":  "2026-11-28T08:59:00.310Z",
+    "savedAt":  "2026-11-28T08:59:00.423Z",
     "groups":  [
                    {
                        "id":  "c88f2d9c-8943-4a1b-af90-6a0e82e48bf8",
@@ -32,6 +32,16 @@
                         "id":  "5b199370-9f51-48fb-92db-3ddca5886435",
                         "title":  "US002 - Create a textbook listing by barcode",
                         "description":  "As a Student, I want to create a textbook listing by scanning its barcode, so that I can avoid typing book details.\n\nAcceptance Criteria:\n- Given a barcode matches a catalog record, when I scan it, then the ISBN and title are filled in.\n- Given details are filled in, when I review the draft, then I can edit them before publishing.\n- Given a scan is unreadable or has no match, then the app offers manual entry and preserves my draft.",
+                        "groupId":  "ff8c8148-83ed-4e0a-99ac-ddcddcaf4009",
+                        "status":  "todo",
+                        "type":  "User Story",
+                        "priority":  "Medium",
+                        "owner":  ""
+                    },
+                    {
+                        "id":  "c0b70604-34c4-48f4-af5d-d6c2464cdc22",
+                        "title":  "US003 - Search and filter marketplace listings",
+                        "description":  "As a Student, I want to search and filter active marketplace listings, so that I can find items I need.\n\nAcceptance Criteria:\n- Given active listings exist, when I search by a keyword, then results include matching item titles or descriptions.\n- Given I select a category or maximum price, then results contain only listings that match the selected filters.\n- Given no listings match, then the app displays a clear no-results message.",
                         "groupId":  "ff8c8148-83ed-4e0a-99ac-ddcddcaf4009",
                         "status":  "todo",
                         "type":  "User Story",
