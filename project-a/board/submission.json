@@ -1,5 +1,5 @@
 {
-    "savedAt":  "2026-11-28T08:12:05.013Z",
+    "savedAt":  "2026-11-28T08:12:05.114Z",
     "groups":  [
                    {
                        "id":  "eb4f47da-b7b8-4c26-b405-cfe34cf15583",
@@ -32,6 +32,16 @@
                         "id":  "c93ecf71-8c21-47ff-9d1b-ec4efc5a7ac0",
                         "title":  "US002 - Plan courses across future semesters",
                         "description":  "As a Student, I want to plan courses across future semesters, so that I can map a path to graduation.\n\nAcceptance Criteria:\n- Given a future-term course has unknown seat availability, when I add it to my roadmap, then it is labeled “Unconfirmed.”\n- Given a course is in my roadmap, when I move it to another semester, then it appears only in the selected semester.\n- Given I remove a course, when I view that semester, then it is absent.",
+                        "groupId":  "d4658feb-696c-4077-87d2-c5f2aaa36c44",
+                        "status":  "todo",
+                        "type":  "User Story",
+                        "priority":  "Medium",
+                        "owner":  ""
+                    },
+                    {
+                        "id":  "70f243a6-233f-46ec-91e2-954458682d51",
+                        "title":  "US003 - Check current course availability",
+                        "description":  "As a Student, I want to see current seat availability, so that I can avoid planning a full course for this term.\n\nAcceptance Criteria:\n- Given availability data is available, when I view a current-term course, then its open or full status is shown.\n- Given the course is full, when I add it to my current-term roadmap, then the system blocks it and explains why.\n- Given availability cannot be verified, when I view the course, then its status is “Unknown.”",
                         "groupId":  "d4658feb-696c-4077-87d2-c5f2aaa36c44",
                         "status":  "todo",
                         "type":  "User Story",
