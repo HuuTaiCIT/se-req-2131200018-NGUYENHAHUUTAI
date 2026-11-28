@@ -1,5 +1,5 @@
 {
-    "savedAt":  "2026-11-28T08:59:00.423Z",
+    "savedAt":  "2026-11-28T08:59:00.505Z",
     "groups":  [
                    {
                        "id":  "c88f2d9c-8943-4a1b-af90-6a0e82e48bf8",
@@ -42,6 +42,16 @@
                         "id":  "c0b70604-34c4-48f4-af5d-d6c2464cdc22",
                         "title":  "US003 - Search and filter marketplace listings",
                         "description":  "As a Student, I want to search and filter active marketplace listings, so that I can find items I need.\n\nAcceptance Criteria:\n- Given active listings exist, when I search by a keyword, then results include matching item titles or descriptions.\n- Given I select a category or maximum price, then results contain only listings that match the selected filters.\n- Given no listings match, then the app displays a clear no-results message.",
+                        "groupId":  "ff8c8148-83ed-4e0a-99ac-ddcddcaf4009",
+                        "status":  "todo",
+                        "type":  "User Story",
+                        "priority":  "Medium",
+                        "owner":  ""
+                    },
+                    {
+                        "id":  "9e21d14d-f344-4d97-b135-b9fa569130f6",
+                        "title":  "US004 - Choose a safe exchange zone before chat",
+                        "description":  "As a Student, I want to choose a Safe Exchange Zone before chatting about a physical meetup, so that I can arrange an exchange in an approved public place.\n\nAcceptance Criteria:\n- Given I start a chat for a physical item, when no zone is selected, then the app requires a zone before enabling chat.\n- Given I choose a zone, then the app offers only active, university-approved zones.\n- Given a zone is selected, then both participants can view the selected meetup location.",
                         "groupId":  "ff8c8148-83ed-4e0a-99ac-ddcddcaf4009",
                         "status":  "todo",
                         "type":  "User Story",
