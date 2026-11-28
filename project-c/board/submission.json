@@ -1,5 +1,5 @@
 {
-    "savedAt":  "2026-11-28T09:05:17.887Z",
+    "savedAt":  "2026-11-28T09:05:17.985Z",
     "groups":  [
                    {
                        "id":  "5df336ab-7f6a-4beb-a561-9a7590e5e037",
@@ -24,8 +24,8 @@
                      "ambiguity1":  "The student wants a No Peanuts filter to hide peanut-containing dishes, but the notes do not define whether this includes cross-contamination or precautionary may-contain labels. They also do not say how the filter treats dishes with missing or unknown allergen data. These rules affect which foods appear to an allergic student.",
                      "ambiguity2":  "The IT team says the kitchen display system must work offline for at least 10 minutes and sync when the internet returns, but the notes do not define which functions remain available, whether new orders can reach the kitchen during an outage, how offline status changes are stored, or how conflicting updates are reconciled after reconnection.",
                      "conflictSolution":  "The notes contain no direct opposing requests. They do reveal an operational conflict risk: the Chef needs instant Sold Out updates while the kitchen display may lose internet connectivity. Keep existing orders and kitchen actions in durable local storage for the 10-minute offline period. Mark new or affected orders as pending when availability cannot be confirmed. On reconnection, synchronize changes using unique order IDs; if an item was marked Sold Out, notify the student and require them to update or cancel the affected item rather than silently confirming it.",
-                     "nfr1":  "",
-                     "nfr2":  "",
-                     "nfr3":  ""
+                     "nfr1":  "Availability and resilience: The kitchen display must remain usable for at least 10 minutes without internet, retain queued orders and status changes locally, and synchronize them once connectivity returns without duplicating orders.",
+                     "nfr2":  "Performance: When connected, a Chef\u0027s Sold Out change must be reflected in the student menu within 5 seconds and prevent new orders for that item.",
+                     "nfr3":  "Allergen safety and usability: The No Peanuts filter must hide menu items marked as containing peanuts and items with unknown peanut-allergen data; the filtered menu must clearly show when no items match."
                  }
 }
