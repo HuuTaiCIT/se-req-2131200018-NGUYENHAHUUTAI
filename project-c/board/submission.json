@@ -1,5 +1,5 @@
 {
-    "savedAt":  "2026-11-28T09:05:17.985Z",
+    "savedAt":  "2026-11-28T09:05:18.090Z",
     "groups":  [
                    {
                        "id":  "5df336ab-7f6a-4beb-a561-9a7590e5e037",
@@ -18,7 +18,16 @@
                    }
                ],
     "tickets":  [
-
+                    {
+                        "id":  "7697cac8-be7a-41a4-9db4-bb89b5b1249f",
+                        "title":  "US001 - Filter menu items by peanuts",
+                        "description":  "As a Student with a peanut allergy, I want to filter out items containing or possibly containing peanuts, so that I can avoid seeing unsafe food choices.\n\nAcceptance Criteria:\n- Given I enable No Peanuts, when the menu loads, then items marked as containing peanuts are hidden.\n- Given an item\u0027s peanut-allergen information is unknown, when the filter is on, then that item is hidden.\n- Given no safe items match, then the app displays a clear no-results message.",
+                        "groupId":  "1051d481-c4cb-47fa-a981-19a4f925aa95",
+                        "status":  "todo",
+                        "type":  "User Story",
+                        "priority":  "Medium",
+                        "owner":  ""
+                    }
                 ],
     "analysis":  {
                      "ambiguity1":  "The student wants a No Peanuts filter to hide peanut-containing dishes, but the notes do not define whether this includes cross-contamination or precautionary may-contain labels. They also do not say how the filter treats dishes with missing or unknown allergen data. These rules affect which foods appear to an allergic student.",
