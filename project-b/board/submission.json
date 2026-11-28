@@ -1,5 +1,5 @@
 {
-    "savedAt":  "2026-11-28T08:43:33.583Z",
+    "savedAt":  "2026-11-28T08:54:33.818Z",
     "groups":  [
                    {
                        "id":  "c88f2d9c-8943-4a1b-af90-6a0e82e48bf8",
@@ -24,8 +24,8 @@
                      "ambiguity1":  "The Student Union President requires a valid .edu email, but \"valid\" is not defined. The notes do not say whether any .edu address is accepted or only university-issued addresses, or whether users must verify ownership before creating or using an account.",
                      "ambiguity2":  "The student asks to scan a textbook barcode instead of typing its ISBN and title, but the notes do not specify which barcode formats or device cameras must be supported, where the app obtains matching book details, or what happens when a scan is unreadable or has no match. Without these rules, the scan and fallback behavior cannot be implemented consistently.",
                      "conflictSolution":  "The University Legal Team prohibits the app and university from processing or holding money, while the Student Union President wants a 2% transaction fee. For the initial release, the app will not process payments or charge a fee. Listings may show an asking price, and buyers and sellers will arrange payment directly outside the app using cash or a payment service. Reconsider any fee only after written Legal approval and a compliant third-party payment arrangement.",
-                     "nfr1":  "",
-                     "nfr2":  "",
-                     "nfr3":  ""
+                     "nfr1":  "Security and account integrity: Only users who verify ownership of an eligible university .edu email may access marketplace features such as listing items or messaging.",
+                     "nfr2":  "Safety: For physical exchanges, the app must require users to select an active, university-approved Safe Exchange Zone before enabling chat about the meetup.",
+                     "nfr3":  "Usability and reliability: If a textbook barcode is unreadable or has no catalog match, the app must preserve the listing draft and provide manual ISBN and title entry."
                  }
 }
