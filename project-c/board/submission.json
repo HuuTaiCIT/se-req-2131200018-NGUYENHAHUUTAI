@@ -1,5 +1,5 @@
 {
-    "savedAt":  "2026-11-28T09:06:43.166Z",
+    "savedAt":  "2026-11-28T09:06:43.294Z",
     "groups":  [
                    {
                        "id":  "5df336ab-7f6a-4beb-a561-9a7590e5e037",
@@ -65,6 +65,36 @@
                         "groupId":  "1051d481-c4cb-47fa-a981-19a4f925aa95",
                         "status":  "todo",
                         "type":  "User Story",
+                        "priority":  "Medium",
+                        "owner":  ""
+                    },
+                    {
+                        "id":  "fb5ef864-d08b-403c-9af1-69775e7021bb",
+                        "title":  "NFR Epic 1: Availability and resilience: The kitchen display must remain usable fo",
+                        "description":  "Availability and resilience: The kitchen display must remain usable for at least 10 minutes without internet, retain queued orders and status changes locally, and synchronize them once connectivity returns without duplicating orders.",
+                        "groupId":  "1051d481-c4cb-47fa-a981-19a4f925aa95",
+                        "status":  "todo",
+                        "type":  "Epic",
+                        "priority":  "Medium",
+                        "owner":  ""
+                    },
+                    {
+                        "id":  "172c65b8-df50-40f4-a185-e7af29379add",
+                        "title":  "NFR Epic 2: Performance: When connected, a Chef\u0027s Sold Out change must be reflecte",
+                        "description":  "Performance: When connected, a Chef\u0027s Sold Out change must be reflected in the student menu within 5 seconds and prevent new orders for that item.",
+                        "groupId":  "1051d481-c4cb-47fa-a981-19a4f925aa95",
+                        "status":  "todo",
+                        "type":  "Epic",
+                        "priority":  "Medium",
+                        "owner":  ""
+                    },
+                    {
+                        "id":  "aab79210-25d1-49a9-964f-b25ae493d69a",
+                        "title":  "NFR Epic 3: Allergen safety and usability: The No Peanuts filter must hide menu it",
+                        "description":  "Allergen safety and usability: The No Peanuts filter must hide menu items marked as containing peanuts and items with unknown peanut-allergen data; the filtered menu must clearly show when no items match.",
+                        "groupId":  "1051d481-c4cb-47fa-a981-19a4f925aa95",
+                        "status":  "todo",
+                        "type":  "Epic",
                         "priority":  "Medium",
                         "owner":  ""
                     }
