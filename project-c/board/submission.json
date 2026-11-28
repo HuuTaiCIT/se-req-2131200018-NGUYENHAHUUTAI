@@ -1,5 +1,5 @@
 {
-    "savedAt":  "2026-11-28T09:05:53.178Z",
+    "savedAt":  "2026-11-28T09:05:53.290Z",
     "groups":  [
                    {
                        "id":  "5df336ab-7f6a-4beb-a561-9a7590e5e037",
@@ -32,6 +32,16 @@
                         "id":  "13862fa7-1f55-428c-a44a-87c8e72d01c4",
                         "title":  "US002 - Place a mobile food order",
                         "description":  "As a Student, I want to order available menu items on my phone, so that I can spend less time in the cafeteria line.\n\nAcceptance Criteria:\n- Given an item is available, when I add it, then it appears in my order summary with its quantity.\n- Given an item is unavailable, when I submit an order containing it, then submission is blocked and the item is identified.\n- Given all items are available, when I submit, then the system confirms the order and shows its number.",
+                        "groupId":  "1051d481-c4cb-47fa-a981-19a4f925aa95",
+                        "status":  "todo",
+                        "type":  "User Story",
+                        "priority":  "Medium",
+                        "owner":  ""
+                    },
+                    {
+                        "id":  "9fe8e6db-3244-4c22-b344-b163eafbb8d8",
+                        "title":  "US003 - View order preparation status",
+                        "description":  "As a Student, I want to see whether my order is received, being prepared, or ready, so that I know when to collect it.\n\nAcceptance Criteria:\n- Given I have an active order, when the kitchen changes its status, then the updated status appears in my order view.\n- Given my order becomes ready, then the app displays a ready-for-pickup notice.\n- Given an item is unavailable and my order is cancelled, then the app identifies the item and shows the cancellation status.",
                         "groupId":  "1051d481-c4cb-47fa-a981-19a4f925aa95",
                         "status":  "todo",
                         "type":  "User Story",
