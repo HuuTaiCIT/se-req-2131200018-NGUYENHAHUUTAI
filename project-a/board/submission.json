@@ -1,29 +1,40 @@
 {
-  "savedAt": "2026-11-28T07:35:37.309Z",
-  "groups": [
-    {
-      "id": "eb4f47da-b7b8-4c26-b405-cfe34cf15583",
-      "name": "Blockers",
-      "color": "#2563eb"
-    },
-    {
-      "id": "d4658feb-696c-4077-87d2-c5f2aaa36c44",
-      "name": "Standard Work",
-      "color": "#059669"
-    },
-    {
-      "id": "5ff3c4d7-a9ef-440b-b2d5-377b1791befa",
-      "name": "Minors",
-      "color": "#d97706"
-    }
-  ],
-  "tickets": [],
-  "analysis": {
-    "ambiguity1": "The requirement to “warn me if I am choosing a class that starts at 8:00 AM” is unclear. It does not specify whether the system should display a notice, ask the student to confirm, or prevent the student from adding the class to the roadmap. It is also unclear whether students can change the warning time threshold.",
-    "ambiguity2": "The requirement to “link to the live database” does not specify which data must be synchronized, how often it must be updated, or what the system should do if the database is unavailable or the data is delayed. These details affect how the system checks course availability and prerequisites.",
-    "conflictSolution": "The Registrar says students must not be able to add full classes to their roadmaps, while the Head of Advising wants students to plan four years ahead, when future class availability is unknown. Resolve this by distinguishing between courses currently open for registration and courses planned for future terms. For currently open courses, check the live database and prevent students from adding a course if it is full. For future courses with unknown availability, allow students to add them to the roadmap but mark their availability as “unconfirmed.” Check availability again when registration data becomes available. Prerequisite rules still apply, except when an advisor overrides them; every override must be logged for auditing.",
-    "nfr1": "Security and privacy: Students can view only their own schedules and roadmaps. They must not be able to access another student’s schedule.",
-    "nfr2": "Auditability: The system must record every advisor override of a prerequisite for auditing.",
-    "nfr3": "Data freshness and reliability: Course availability must be checked against current registration data. If availability cannot be verified, the system must clearly indicate that it is unconfirmed."
-  }
+    "savedAt":  "2026-11-28T08:12:04.895Z",
+    "groups":  [
+                   {
+                       "id":  "eb4f47da-b7b8-4c26-b405-cfe34cf15583",
+                       "name":  "Blockers",
+                       "color":  "#2563eb"
+                   },
+                   {
+                       "id":  "d4658feb-696c-4077-87d2-c5f2aaa36c44",
+                       "name":  "Standard Work",
+                       "color":  "#059669"
+                   },
+                   {
+                       "id":  "5ff3c4d7-a9ef-440b-b2d5-377b1791befa",
+                       "name":  "Minors",
+                       "color":  "#d97706"
+                   }
+               ],
+    "tickets":  [
+                    {
+                        "id":  "f33710d9-d2a7-4ceb-b47e-d0ed0cb25d07",
+                        "title":  "US001 - View prerequisite requirements",
+                        "description":  "As a Student, I want to view a course\u0027s prerequisites, so that I can tell whether I can add it to my roadmap.\n\nAcceptance Criteria:\n- Given a course has prerequisites, when I open its details, then all prerequisites are listed.\n- Given I have not completed a prerequisite, when I add the course to a current-term roadmap, then the system blocks it and names the unmet prerequisite.\n- Given I completed all prerequisites, when I add the course, then the system allows it.",
+                        "groupId":  "d4658feb-696c-4077-87d2-c5f2aaa36c44",
+                        "status":  "todo",
+                        "type":  "User Story",
+                        "priority":  "Medium",
+                        "owner":  ""
+                    }
+                ],
+    "analysis":  {
+                     "ambiguity1":  "The requirement to â€œwarn me if I am choosing a class that starts at 8:00 AMâ€ is unclear. It does not specify whether the system should display a notice, ask the student to confirm, or prevent the student from adding the class to the roadmap. It is also unclear whether students can change the warning time threshold.",
+                     "ambiguity2":  "The requirement to â€œlink to the live databaseâ€ does not specify which data must be synchronized, how often it must be updated, or what the system should do if the database is unavailable or the data is delayed. These details affect how the system checks course availability and prerequisites.",
+                     "conflictSolution":  "The Registrar says students must not be able to add full classes to their roadmaps, while the Head of Advising wants students to plan four years ahead, when future class availability is unknown. Resolve this by distinguishing between courses currently open for registration and courses planned for future terms. For currently open courses, check the live database and prevent students from adding a course if it is full. For future courses with unknown availability, allow students to add them to the roadmap but mark their availability as â€œunconfirmed.â€ Check availability again when registration data becomes available. Prerequisite rules still apply, except when an advisor overrides them; every override must be logged for auditing.",
+                     "nfr1":  "Security and privacy: Students can view only their own schedules and roadmaps. They must not be able to access another studentâ€™s schedule.",
+                     "nfr2":  "Auditability: The system must record every advisor override of a prerequisite for auditing.",
+                     "nfr3":  "Data freshness and reliability: Course availability must be checked against current registration data. If availability cannot be verified, the system must clearly indicate that it is unconfirmed."
+                 }
 }
