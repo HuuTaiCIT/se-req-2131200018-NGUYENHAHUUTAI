@@ -1,5 +1,5 @@
 {
-    "savedAt":  "2026-11-28T09:05:53.290Z",
+    "savedAt":  "2026-11-28T09:05:53.391Z",
     "groups":  [
                    {
                        "id":  "5df336ab-7f6a-4beb-a561-9a7590e5e037",
@@ -42,6 +42,16 @@
                         "id":  "9fe8e6db-3244-4c22-b344-b163eafbb8d8",
                         "title":  "US003 - View order preparation status",
                         "description":  "As a Student, I want to see whether my order is received, being prepared, or ready, so that I know when to collect it.\n\nAcceptance Criteria:\n- Given I have an active order, when the kitchen changes its status, then the updated status appears in my order view.\n- Given my order becomes ready, then the app displays a ready-for-pickup notice.\n- Given an item is unavailable and my order is cancelled, then the app identifies the item and shows the cancellation status.",
+                        "groupId":  "1051d481-c4cb-47fa-a981-19a4f925aa95",
+                        "status":  "todo",
+                        "type":  "User Story",
+                        "priority":  "Medium",
+                        "owner":  ""
+                    },
+                    {
+                        "id":  "0eab4234-7040-47e4-aa4b-0499b70a0bf2",
+                        "title":  "US004 - Mark a menu item sold out",
+                        "description":  "As a Chef, I want to mark a menu item Sold Out, so that students cannot order food the kitchen no longer has.\n\nAcceptance Criteria:\n- Given I am authorized kitchen staff, when I mark an item Sold Out, then the kitchen display labels it unavailable.\n- Given the system is online, when I save the change, then the student menu reflects it within 5 seconds.\n- Given an item is Sold Out, when a student submits an order containing it, then the system blocks the item and explains why.",
                         "groupId":  "1051d481-c4cb-47fa-a981-19a4f925aa95",
                         "status":  "todo",
                         "type":  "User Story",
