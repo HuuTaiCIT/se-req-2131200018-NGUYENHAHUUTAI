@@ -1,5 +1,5 @@
 {
-    "savedAt":  "2026-11-28T08:12:04.895Z",
+    "savedAt":  "2026-11-28T08:12:05.013Z",
     "groups":  [
                    {
                        "id":  "eb4f47da-b7b8-4c26-b405-cfe34cf15583",
@@ -22,6 +22,16 @@
                         "id":  "f33710d9-d2a7-4ceb-b47e-d0ed0cb25d07",
                         "title":  "US001 - View prerequisite requirements",
                         "description":  "As a Student, I want to view a course\u0027s prerequisites, so that I can tell whether I can add it to my roadmap.\n\nAcceptance Criteria:\n- Given a course has prerequisites, when I open its details, then all prerequisites are listed.\n- Given I have not completed a prerequisite, when I add the course to a current-term roadmap, then the system blocks it and names the unmet prerequisite.\n- Given I completed all prerequisites, when I add the course, then the system allows it.",
+                        "groupId":  "d4658feb-696c-4077-87d2-c5f2aaa36c44",
+                        "status":  "todo",
+                        "type":  "User Story",
+                        "priority":  "Medium",
+                        "owner":  ""
+                    },
+                    {
+                        "id":  "c93ecf71-8c21-47ff-9d1b-ec4efc5a7ac0",
+                        "title":  "US002 - Plan courses across future semesters",
+                        "description":  "As a Student, I want to plan courses across future semesters, so that I can map a path to graduation.\n\nAcceptance Criteria:\n- Given a future-term course has unknown seat availability, when I add it to my roadmap, then it is labeled “Unconfirmed.”\n- Given a course is in my roadmap, when I move it to another semester, then it appears only in the selected semester.\n- Given I remove a course, when I view that semester, then it is absent.",
                         "groupId":  "d4658feb-696c-4077-87d2-c5f2aaa36c44",
                         "status":  "todo",
                         "type":  "User Story",
