@@ -1,5 +1,5 @@
 {
-    "savedAt":  "2026-11-28T08:54:33.818Z",
+    "savedAt":  "2026-11-28T08:54:59.333Z",
     "groups":  [
                    {
                        "id":  "c88f2d9c-8943-4a1b-af90-6a0e82e48bf8",
@@ -18,7 +18,16 @@
                    }
                ],
     "tickets":  [
-
+                    {
+                        "id":  "72513c04-6aeb-47de-808d-eb55fa0d91e3",
+                        "title":  "US001 - Verify a student account",
+                        "description":  "As a Student, I want to register with my university .edu email, so that access to the marketplace is limited to the campus community.\n\nAcceptance Criteria:\n- Given I enter an eligible .edu email, when I request registration, then the system sends a verification link.\n- Given my email is unverified, when I try to list an item or start a chat, then access is denied.\n- Given I follow the verification link, then my account is activated.",
+                        "groupId":  "ff8c8148-83ed-4e0a-99ac-ddcddcaf4009",
+                        "status":  "todo",
+                        "type":  "User Story",
+                        "priority":  "Medium",
+                        "owner":  ""
+                    }
                 ],
     "analysis":  {
                      "ambiguity1":  "The Student Union President requires a valid .edu email, but \"valid\" is not defined. The notes do not say whether any .edu address is accepted or only university-issued addresses, or whether users must verify ownership before creating or using an account.",
