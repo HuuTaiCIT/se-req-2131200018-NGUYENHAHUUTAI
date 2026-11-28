@@ -1,5 +1,5 @@
 {
-    "savedAt":  "2026-11-28T08:12:05.202Z",
+    "savedAt":  "2026-11-28T08:12:05.310Z",
     "groups":  [
                    {
                        "id":  "eb4f47da-b7b8-4c26-b405-cfe34cf15583",
@@ -52,6 +52,16 @@
                         "id":  "3af4c736-a6aa-40b9-85a1-3aec6c966e92",
                         "title":  "US004 - Get an early-class warning",
                         "description":  "As a Student, I want a warning when a course starts at 8:00 AM, so that I can consider the schedule before adding it.\n\nAcceptance Criteria:\n- Given a course begins at 8:00 AM, when I add it to my roadmap, then a warning names the course and start time.\n- Given the course begins at another time, when I add it, then no 8:00 AM warning appears.\n- Given the warning appears, when I confirm I want to continue, then the course is added.",
+                        "groupId":  "d4658feb-696c-4077-87d2-c5f2aaa36c44",
+                        "status":  "todo",
+                        "type":  "User Story",
+                        "priority":  "Medium",
+                        "owner":  ""
+                    },
+                    {
+                        "id":  "d96099a7-502b-4874-b637-bdb069046fa1",
+                        "title":  "US005 - Record an advisor prerequisite override",
+                        "description":  "As an Advisor, I want to override a prerequisite for a student with special permission, so that I can record an approved exception.\n\nAcceptance Criteria:\n- Given I am an authorized advisor, when I select a student and course and enter a reason, then the system permits the override.\n- Given an override is saved, then the system records the advisor, student, course, reason, and timestamp.\n- Given I am not authorized, when I attempt an override, then the system denies it.",
                         "groupId":  "d4658feb-696c-4077-87d2-c5f2aaa36c44",
                         "status":  "todo",
                         "type":  "User Story",
