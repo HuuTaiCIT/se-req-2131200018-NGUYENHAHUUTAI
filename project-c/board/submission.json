@@ -1,0 +1,31 @@
+{
+    "savedAt":  "2026-11-28T09:04:24.948Z",
+    "groups":  [
+                   {
+                       "id":  "5df336ab-7f6a-4beb-a561-9a7590e5e037",
+                       "name":  "Blockers",
+                       "color":  "#2563eb"
+                   },
+                   {
+                       "id":  "1051d481-c4cb-47fa-a981-19a4f925aa95",
+                       "name":  "Standard Work",
+                       "color":  "#059669"
+                   },
+                   {
+                       "id":  "4f11e24c-7607-48d4-82d5-1af37b45b749",
+                       "name":  "Minors",
+                       "color":  "#d97706"
+                   }
+               ],
+    "tickets":  [
+
+                ],
+    "analysis":  {
+                     "ambiguity1":  "The student wants a No Peanuts filter to hide peanut-containing dishes, but the notes do not define whether this includes cross-contamination or precautionary may-contain labels. They also do not say how the filter treats dishes with missing or unknown allergen data. These rules affect which foods appear to an allergic student.",
+                     "ambiguity2":  "",
+                     "conflictSolution":  "",
+                     "nfr1":  "",
+                     "nfr2":  "",
+                     "nfr3":  ""
+                 }
+}
