@@ -1,0 +1,31 @@
+{
+    "savedAt":  "2026-11-28T08:20:59.929Z",
+    "groups":  [
+                   {
+                       "id":  "c88f2d9c-8943-4a1b-af90-6a0e82e48bf8",
+                       "name":  "Blockers",
+                       "color":  "#2563eb"
+                   },
+                   {
+                       "id":  "ff8c8148-83ed-4e0a-99ac-ddcddcaf4009",
+                       "name":  "Standard Work",
+                       "color":  "#059669"
+                   },
+                   {
+                       "id":  "682010ae-7461-4849-b5f5-bfc0f1bc7e0e",
+                       "name":  "Minors",
+                       "color":  "#d97706"
+                   }
+               ],
+    "tickets":  [
+
+                ],
+    "analysis":  {
+                     "ambiguity1":  "The Student Union President requires a valid .edu email, but \"valid\" is not defined. The notes do not say whether any .edu address is accepted or only university-issued addresses, or whether users must verify ownership before creating or using an account.",
+                     "ambiguity2":  "",
+                     "conflictSolution":  "",
+                     "nfr1":  "",
+                     "nfr2":  "",
+                     "nfr3":  ""
+                 }
+}
