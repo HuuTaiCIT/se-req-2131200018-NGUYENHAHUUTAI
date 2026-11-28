@@ -1,5 +1,5 @@
 {
-    "savedAt":  "2026-11-28T08:54:59.333Z",
+    "savedAt":  "2026-11-28T08:59:00.310Z",
     "groups":  [
                    {
                        "id":  "c88f2d9c-8943-4a1b-af90-6a0e82e48bf8",
@@ -22,6 +22,16 @@
                         "id":  "72513c04-6aeb-47de-808d-eb55fa0d91e3",
                         "title":  "US001 - Verify a student account",
                         "description":  "As a Student, I want to register with my university .edu email, so that access to the marketplace is limited to the campus community.\n\nAcceptance Criteria:\n- Given I enter an eligible .edu email, when I request registration, then the system sends a verification link.\n- Given my email is unverified, when I try to list an item or start a chat, then access is denied.\n- Given I follow the verification link, then my account is activated.",
+                        "groupId":  "ff8c8148-83ed-4e0a-99ac-ddcddcaf4009",
+                        "status":  "todo",
+                        "type":  "User Story",
+                        "priority":  "Medium",
+                        "owner":  ""
+                    },
+                    {
+                        "id":  "5b199370-9f51-48fb-92db-3ddca5886435",
+                        "title":  "US002 - Create a textbook listing by barcode",
+                        "description":  "As a Student, I want to create a textbook listing by scanning its barcode, so that I can avoid typing book details.\n\nAcceptance Criteria:\n- Given a barcode matches a catalog record, when I scan it, then the ISBN and title are filled in.\n- Given details are filled in, when I review the draft, then I can edit them before publishing.\n- Given a scan is unreadable or has no match, then the app offers manual entry and preserves my draft.",
                         "groupId":  "ff8c8148-83ed-4e0a-99ac-ddcddcaf4009",
                         "status":  "todo",
                         "type":  "User Story",
